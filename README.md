@@ -66,6 +66,7 @@ EDGAR API ► MongoDB (edgar.companyfacts) ──────┘                
 | `pipeline/validate.py` | Step 6: counts, key checks, record trace |
 | `pipeline/serve_athena.py` | Step 7: Glue check, Athena saved queries, results |
 | `output/` | all generated documentation (manifests, counts, join report, validation, trace, Athena results) |
+| `notebooks/project2-walkthrough.ipynb` | read-only tour of every layer: source systems, bronze objects and manifests, silver and gold tables, validation, and live Athena saved queries (opens in JupyterLab at :8888) |
 
 ## Step 2 – Source systems
 
