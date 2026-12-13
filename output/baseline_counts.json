@@ -1,0 +1,30 @@
+{
+  "measured_at": "2026-12-13T15:56:03+00:00",
+  "fsds_quarter": "2026q1",
+  "counts": {
+    "fsds_sub": {
+      "system": "postgres sec.fsds_sub",
+      "rows": 6169
+    },
+    "fsds_num": {
+      "system": "postgres sec.fsds_num",
+      "rows": 3690955
+    },
+    "fsds_tag": {
+      "system": "postgres sec.fsds_tag",
+      "rows": 91794
+    },
+    "fsds_pre": {
+      "system": "postgres sec.fsds_pre",
+      "rows": 733134
+    },
+    "sp500_constituents": {
+      "system": "postgres sec.sp500_constituents",
+      "rows": 503
+    },
+    "companyfacts": {
+      "system": "mongodb edgar.companyfacts",
+      "documents": 500
+    }
+  }
+}

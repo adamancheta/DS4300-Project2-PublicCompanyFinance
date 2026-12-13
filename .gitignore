@@ -1,0 +1,11 @@
+# Downloaded source data (large) - fetched automatically by pipeline/fetch_sources.py
+data/
+Datasets/
+.env
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+output/pipeline.log
+.claude/
+.vscode/
+spark-warehouse/

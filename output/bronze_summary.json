@@ -1,0 +1,38 @@
+{
+  "fsds_sub": {
+    "rows": 6169,
+    "source_rows": 6169,
+    "match": true,
+    "prefix": "s3://lake/raw/fsds_sub/2026-12-13/"
+  },
+  "fsds_num": {
+    "rows": 3690955,
+    "source_rows": 3690955,
+    "match": true,
+    "prefix": "s3://lake/raw/fsds_num/2026-12-13/"
+  },
+  "fsds_tag": {
+    "rows": 91794,
+    "source_rows": 91794,
+    "match": true,
+    "prefix": "s3://lake/raw/fsds_tag/2026-12-13/"
+  },
+  "fsds_pre": {
+    "rows": 733134,
+    "source_rows": 733134,
+    "match": true,
+    "prefix": "s3://lake/raw/fsds_pre/2026-12-13/"
+  },
+  "sp500_constituents": {
+    "rows": 503,
+    "source_rows": 503,
+    "match": true,
+    "prefix": "s3://lake/raw/sp500_constituents/2026-12-13/"
+  },
+  "companyfacts": {
+    "rows": 500,
+    "source_rows": 500,
+    "match": true,
+    "prefix": "s3://lake/raw/companyfacts/2026-12-13/"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "glue_tables": {
+    "silver": [
+      "companyfacts_company",
+      "companyfacts_concept",
+      "companyfacts_fact",
+      "fsds_num",
+      "fsds_pre",
+      "fsds_sub",
+      "fsds_sub_co_registrants",
+      "fsds_tag",
+      "sp500_constituents"
+    ],
+    "gold": [
+      "company_fundamentals",
+      "sector_summary"
+    ]
+  },
+  "queries": {
+    "bq1_sector_growth_vs_margin": {
+      "description": "BQ1 - Sector revenue growth (3-yr CAGR) vs. profitability, ranked by growth",
+      "named_query_id": "a1454082-2a8b-457f-9dc8-f04fdaeec444",
+      "query_execution_id": "ad01d8a9-81a3-4a62-97c7-c763c05f2f70",
+      "rows": 11
+    },
+    "bq1_growth_quartile_margin": {
+      "description": "BQ1 - Are faster growers more profitable? Net margin by revenue-growth quartile",
+      "named_query_id": "ce63cdc2-b722-42f9-8550-f83e42ab73d1",
+      "query_execution_id": "86c3683b-6945-41d0-a5c9-36d85a2a5d4c",
+      "rows": 4
+    },
+    "bq1_top_revenue_growers": {
+      "description": "BQ1 - Fastest-growing S&P 500 companies (revenue >= $1bn)",
+      "named_query_id": "55872c4f-8b4d-477b-8f23-372bf6e8abfa",
+      "query_execution_id": "6652c53d-37d1-4c24-85b1-b462d86bf39a",
+      "rows": 15
+    },
+    "bq2_sector_leverage_change": {
+      "description": "BQ2 - Change in leverage (liabilities / assets) by sector over five years",
+      "named_query_id": "1004b00e-cb30-437c-8134-c939d513fb8a",
+      "query_execution_id": "9967bf29-ba36-461d-b18f-8ebe25cf1024",
+      "rows": 11
+    },
+    "bq2_top_leverage_increases": {
+      "description": "BQ2 - Companies whose leverage rose the most over five years",
+      "named_query_id": "1b5239c3-b4d8-4748-9d73-cef9b98785ba",
+      "query_execution_id": "896e7974-f6db-4fdc-b8e6-f4477df2b33c",
+      "rows": 15
+    }
+  },
+  "named_queries_registered": [
+    "bq2_sector_leverage_change",
+    "bq2_top_leverage_increases",
+    "bq1_top_revenue_growers",
+    "bq1_sector_growth_vs_margin",
+    "bq1_growth_quartile_margin"
+  ]
+}

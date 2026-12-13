@@ -1,0 +1,12 @@
+gics_sector,n_with_leverage_change,median_leverage_5y_prior,median_leverage,median_leverage_change_5y,share_more_leveraged
+Consumer Discretionary,39,0.7413,0.7623,0.0237,0.5385
+Utilities,28,0.7233,0.7291,0.015,0.6071
+Financials,70,0.8059,0.7882,0.0037,0.6143
+Real Estate,30,0.5113,0.5105,-0.0027,0.4667
+Health Care,48,0.6074,0.5669,-0.0053,0.4792
+Consumer Staples,19,0.7182,0.6626,-0.0173,0.4211
+Industrials,64,0.6378,0.6042,-0.0199,0.4063
+Communication Services,12,0.6735,0.7027,-0.0214,0.4167
+Information Technology,40,0.5252,0.4765,-0.0422,0.425
+Energy,20,0.6206,0.535,-0.0522,0.25
+Materials,20,0.557,0.5422,-0.0712,0.2

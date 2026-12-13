@@ -1,0 +1,108 @@
+# DS4300 Project 2 - ELT pipeline for public company finance.
+#
+#   docker compose up --build
+#
+# brings up every system and runs the whole pipeline end to end:
+#   floci          emulated AWS: S3 (data lake), Glue Data Catalog, Athena
+#   sec-postgres   source system 1 - SEC Financial Statement Data Sets + S&P 500 list
+#   sec-mongo      source system 2 - EDGAR companyfacts JSON documents
+#   spark-iceberg  runs pipeline/run_pipeline.sh (fetch -> source load -> bronze ->
+#                  silver -> gold -> validation -> Athena), then stays up as JupyterLab
+services:
+  floci:
+    image: floci/floci:nightly-11152026
+    container_name: p2-floci
+    networks: [lakehouse_net]
+    ports:
+      - 4566:4566
+    environment:
+      - FLOCI_STORAGE_MODE=hybrid
+      - FLOCI_SERVICES_UI_ENABLED=true
+      - FLOCI_DEFAULT_ACCOUNT_ID=000000000000
+      - AWS_DEFAULT_REGION=us-east-1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  # Source system for the tab-delimited, relational SEC Financial Statement Data
+  # Sets (sub/num/tag/pre are linked by adsh and tag+version) and the S&P 500 CSV.
+  sec-postgres:
+    image: postgres:16
+    container_name: p2-sec-postgres
+    networks: [lakehouse_net]
+    environment:
+      - POSTGRES_DB=sec
+      - POSTGRES_USER=secadmin
+      - POSTGRES_PASSWORD=secadmin
+    ports:
+      - 5433:5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U secadmin -d sec"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  # Source system for EDGAR companyfacts: one nested JSON document per company.
+  sec-mongo:
+    image: mongo:7
+    container_name: p2-sec-mongo
+    networks: [lakehouse_net]
+    command: ["--wiredTigerCacheSizeGB", "0.5"]
+    ports:
+      - 27018:27017
+    volumes:
+      - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  spark-iceberg:
+    container_name: p2-spark-iceberg
+    build: spark/
+    networks: [lakehouse_net]
+    depends_on:
+      floci:
+        condition: service_healthy
+      sec-postgres:
+        condition: service_healthy
+      sec-mongo:
+        condition: service_healthy
+    volumes:
+      - ./data:/home/iceberg/data            # downloaded source files (git-ignored)
+      - ./pipeline:/home/iceberg/pipeline    # pipeline code
+      - ./output:/home/iceberg/output        # manifests, counts, validation, query results
+      - ./notebooks:/home/iceberg/notebooks
+      - ./init:/opt/init:ro
+    command: ["sh", "-c", "/opt/init/01-bootstrap-lake.sh && /home/iceberg/pipeline/run_pipeline.sh; exec /bin/notebook"]
+    environment:
+      - AWS_ACCESS_KEY_ID=000000000000
+      - AWS_SECRET_ACCESS_KEY=test
+      - AWS_REGION=us-east-1
+      - AWS_DEFAULT_REGION=us-east-1
+      - AWS_ENDPOINT_URL=http://floci:4566
+      - AWS_PAGER=
+      - PGHOST=sec-postgres
+      - PGPORT=5432
+      - PGDATABASE=sec
+      - PGUSER=secadmin
+      - PGPASSWORD=secadmin
+      - MONGO_URI=mongodb://sec-mongo:27017
+      - FSDS_QUARTER=2026q1
+      - SEC_USER_AGENT=${SEC_USER_AGENT:-DS4300-Project2 Student Project ds4300.project@example.com}
+      - DATA_DIR=/home/iceberg/data
+      - OUTPUT_DIR=/home/iceberg/output
+      - LAKE_BUCKET=lake
+      - SPARK_DRIVER_MEMORY=4g
+    ports:
+      - 8888:8888
+      - 4040:4040
+
+volumes:
+  pgdata:
+  mongodata:
+
+networks:
+  lakehouse_net:

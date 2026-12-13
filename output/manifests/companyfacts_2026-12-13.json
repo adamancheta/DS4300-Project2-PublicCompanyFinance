@@ -1,0 +1,140 @@
+{
+  "dataset": "companyfacts",
+  "source_system": "MongoDB edgar.companyfacts",
+  "format": "gzipped JSON Lines (one source document per line)",
+  "s3_prefix": "s3://lake/raw/companyfacts/2026-12-13/",
+  "date_loaded": "2026-12-13",
+  "extract_started": "2026-12-13T15:56:18+00:00",
+  "extract_finished": "2026-12-13T15:57:45+00:00",
+  "files": [
+    {
+      "name": "companyfacts-part-0000.jsonl.gz",
+      "rows": 20,
+      "bytes": 6095042
+    },
+    {
+      "name": "companyfacts-part-0001.jsonl.gz",
+      "rows": 20,
+      "bytes": 5537530
+    },
+    {
+      "name": "companyfacts-part-0002.jsonl.gz",
+      "rows": 20,
+      "bytes": 6062307
+    },
+    {
+      "name": "companyfacts-part-0003.jsonl.gz",
+      "rows": 20,
+      "bytes": 5852719
+    },
+    {
+      "name": "companyfacts-part-0004.jsonl.gz",
+      "rows": 20,
+      "bytes": 5838842
+    },
+    {
+      "name": "companyfacts-part-0005.jsonl.gz",
+      "rows": 20,
+      "bytes": 5822016
+    },
+    {
+      "name": "companyfacts-part-0006.jsonl.gz",
+      "rows": 20,
+      "bytes": 5394744
+    },
+    {
+      "name": "companyfacts-part-0007.jsonl.gz",
+      "rows": 20,
+      "bytes": 5066201
+    },
+    {
+      "name": "companyfacts-part-0008.jsonl.gz",
+      "rows": 20,
+      "bytes": 5469878
+    },
+    {
+      "name": "companyfacts-part-0009.jsonl.gz",
+      "rows": 20,
+      "bytes": 5171921
+    },
+    {
+      "name": "companyfacts-part-0010.jsonl.gz",
+      "rows": 20,
+      "bytes": 5612200
+    },
+    {
+      "name": "companyfacts-part-0011.jsonl.gz",
+      "rows": 20,
+      "bytes": 5609049
+    },
+    {
+      "name": "companyfacts-part-0012.jsonl.gz",
+      "rows": 20,
+      "bytes": 5142648
+    },
+    {
+      "name": "companyfacts-part-0013.jsonl.gz",
+      "rows": 20,
+      "bytes": 5335681
+    },
+    {
+      "name": "companyfacts-part-0014.jsonl.gz",
+      "rows": 20,
+      "bytes": 5168037
+    },
+    {
+      "name": "companyfacts-part-0015.jsonl.gz",
+      "rows": 20,
+      "bytes": 5122690
+    },
+    {
+      "name": "companyfacts-part-0016.jsonl.gz",
+      "rows": 20,
+      "bytes": 5827204
+    },
+    {
+      "name": "companyfacts-part-0017.jsonl.gz",
+      "rows": 20,
+      "bytes": 5867929
+    },
+    {
+      "name": "companyfacts-part-0018.jsonl.gz",
+      "rows": 20,
+      "bytes": 4995937
+    },
+    {
+      "name": "companyfacts-part-0019.jsonl.gz",
+      "rows": 20,
+      "bytes": 4988300
+    },
+    {
+      "name": "companyfacts-part-0020.jsonl.gz",
+      "rows": 20,
+      "bytes": 4826792
+    },
+    {
+      "name": "companyfacts-part-0021.jsonl.gz",
+      "rows": 20,
+      "bytes": 3746942
+    },
+    {
+      "name": "companyfacts-part-0022.jsonl.gz",
+      "rows": 20,
+      "bytes": 3174266
+    },
+    {
+      "name": "companyfacts-part-0023.jsonl.gz",
+      "rows": 20,
+      "bytes": 2202177
+    },
+    {
+      "name": "companyfacts-part-0024.jsonl.gz",
+      "rows": 20,
+      "bytes": 970068
+    }
+  ],
+  "row_count": 500,
+  "source_row_count": 500,
+  "counts_match": true,
+  "objects_replaced_from_earlier_run_today": 0
+}

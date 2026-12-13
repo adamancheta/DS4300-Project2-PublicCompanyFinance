@@ -1,0 +1,206 @@
+{
+  "sp500_distinct_ciks": 500,
+  "fsds_distinct_filer_ciks": 5750,
+  "fsds_10k_filer_ciks": 4261,
+  "companyfacts_ciks": 500,
+  "sp500_matched_any_fsds_filing": 495,
+  "sp500_without_any_fsds_filing": 5,
+  "sp500_matched_fsds_10k": 405,
+  "sp500_without_fsds_10k": 95,
+  "fsds_filers_not_in_sp500": 5255,
+  "sp500_matched_companyfacts": 500,
+  "sp500_without_companyfacts": 0,
+  "companyfacts_not_in_sp500": 0,
+  "sp500_without_10k_by_fiscal_year_end": {
+    "0930": 23,
+    "0630": 22,
+    "1031": 13,
+    "0331": 8,
+    "0531": 6,
+    "0831": 6,
+    "0430": 5,
+    "no filing in quarter": 5,
+    "0731": 4,
+    "1231": 2,
+    "0228": 1
+  },
+  "sp500_without_any_fsds_filing_examples": [
+    {
+      "ticker": "NKE",
+      "security": "Nike, Inc.",
+      "cik": "0000320187"
+    },
+    {
+      "ticker": "FDXF",
+      "security": "FedEx Freight",
+      "cik": "0002082247"
+    },
+    {
+      "ticker": "HONA",
+      "security": "Honeywell Aerospace",
+      "cik": "0002089271"
+    },
+    {
+      "ticker": "XOM",
+      "security": "ExxonMobil",
+      "cik": "0002115436"
+    },
+    {
+      "ticker": "VYLR",
+      "security": "Vylor",
+      "cik": "0002128626"
+    }
+  ],
+  "gold_company_fundamentals_rows": 405,
+  "gold_measure_non_null_counts": {
+    "revenue": 389,
+    "net_income": 403,
+    "total_assets": 404,
+    "total_liabilities": 404,
+    "revenue_3y_prior": 386,
+    "total_assets_5y_prior": 390,
+    "total_liabilities_5y_prior": 390,
+    "revenue_cagr_3y": 377,
+    "leverage_change_5y": 390
+  },
+  "companies_missing_revenue_examples": [
+    {
+      "ticker": "LHX",
+      "security": "L3Harris",
+      "gics_sector": "Industrials"
+    },
+    {
+      "ticker": "COF",
+      "security": "Capital One",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "KEY",
+      "security": "KeyCorp",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "SKYD",
+      "security": "Skydance",
+      "gics_sector": "Communication Services"
+    },
+    {
+      "ticker": "TFC",
+      "security": "Truist Financial",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "SW",
+      "security": "Smurfit Westrock",
+      "gics_sector": "Materials"
+    },
+    {
+      "ticker": "CFG",
+      "security": "Citizens Financial Group",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "SYF",
+      "security": "Synchrony Financial",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "BNY",
+      "security": "BNY Mellon",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "APA",
+      "security": "APA Corporation",
+      "gics_sector": "Energy"
+    },
+    {
+      "ticker": "MTB",
+      "security": "M&T Bank",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "RF",
+      "security": "Regions Financial Corporation",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "HBAN",
+      "security": "Huntington Bancshares",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "FITB",
+      "security": "Fifth Third Bancorp",
+      "gics_sector": "Financials"
+    },
+    {
+      "ticker": "USB",
+      "security": "U.S. Bancorp",
+      "gics_sector": "Financials"
+    }
+  ],
+  "companies_missing_revenue_3y_prior_examples": [
+    {
+      "ticker": "GEV",
+      "security": "GE Vernova",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "CEG",
+      "security": "Constellation Energy",
+      "revenue_tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+    },
+    {
+      "ticker": "SOLV",
+      "security": "Solventum",
+      "revenue_tag": "Revenues"
+    },
+    {
+      "ticker": "GEHC",
+      "security": "GE HealthCare",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "BLK",
+      "security": "BlackRock",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "RDDT",
+      "security": "Reddit",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "SN",
+      "security": "SharkNinja",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "APO",
+      "security": "Apollo Global Management",
+      "revenue_tag": "Revenues"
+    },
+    {
+      "ticker": "VLTO",
+      "security": "Veralto",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "TKO",
+      "security": "TKO Group Holdings",
+      "revenue_tag": "Revenues"
+    },
+    {
+      "ticker": "Q",
+      "security": "Qnity Electronics",
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    {
+      "ticker": "BG",
+      "security": "Bunge Global",
+      "revenue_tag": "Revenues"
+    }
+  ],
+  "gold_sector_summary_rows": 11
+}

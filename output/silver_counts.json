@@ -1,0 +1,55 @@
+{
+  "fsds_sub": {
+    "raw_rows": 6169,
+    "exact_duplicates_removed": 0,
+    "rows_sharing_natural_key_after_dedupe": 0,
+    "silver_rows": 6169
+  },
+  "fsds_sub_co_registrants": {
+    "silver_rows": 178
+  },
+  "fsds_num": {
+    "raw_rows": 3690955,
+    "exact_duplicates_removed": 1,
+    "rows_sharing_natural_key_after_dedupe": 16,
+    "silver_rows": 3690954
+  },
+  "fsds_tag": {
+    "raw_rows": 91794,
+    "exact_duplicates_removed": 0,
+    "rows_sharing_natural_key_after_dedupe": 0,
+    "silver_rows": 91794
+  },
+  "fsds_pre": {
+    "raw_rows": 733134,
+    "exact_duplicates_removed": 0,
+    "rows_sharing_natural_key_after_dedupe": 0,
+    "silver_rows": 733134
+  },
+  "sp500_constituents": {
+    "raw_rows": 503,
+    "exact_duplicates_removed": 0,
+    "rows_sharing_natural_key_after_dedupe": 0,
+    "silver_rows": 503,
+    "tickers_flagged_secondary_share_class": 3,
+    "distinct_ciks": 500
+  },
+  "companyfacts_documents": {
+    "raw_documents": 500
+  },
+  "companyfacts_company": {
+    "raw_rows": 500,
+    "exact_duplicates_removed": 0,
+    "rows_sharing_natural_key_after_dedupe": 0,
+    "silver_rows": 500
+  },
+  "companyfacts_concept": {
+    "silver_rows": 8875
+  },
+  "companyfacts_fact": {
+    "raw_rows": 12842683,
+    "exact_duplicates_removed": 0,
+    "silver_rows": 12842683,
+    "flagged_superseded_rereports": 6198169
+  }
+}

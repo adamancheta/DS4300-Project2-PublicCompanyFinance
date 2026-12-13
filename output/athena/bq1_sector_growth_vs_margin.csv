@@ -1,0 +1,12 @@
+gics_sector,n_companies,n_with_revenue_growth,median_revenue_cagr_3y,growth_rank,median_net_margin,margin_rank,aggregate_net_margin,total_revenue_usd_bn
+Information Technology,41,40,0.0982,1,0.1533,3,0.2413,822.0
+Financials,72,59,0.0953,2,0.1803,2,0.2129,2117.8
+Real Estate,30,29,0.0761,3,0.2141,1,0.1757,169.4
+Consumer Discretionary,40,39,0.0668,4,0.0943,9,0.079,2030.6
+Industrials,66,63,0.0563,5,0.1087,8,0.1015,1449.1
+Health Care,50,48,0.0553,6,0.1292,5,0.0683,2602.4
+Consumer Staples,20,19,0.0392,7,0.0755,11,0.0509,1534.1
+Communication Services,15,12,0.0353,8,0.1245,6,0.2151,1249.5
+Utilities,29,28,0.0341,9,0.137,4,0.1343,457.8
+Materials,22,21,-0.0006,10,0.0861,10,0.076,400.2
+Energy,20,19,-0.0357,11,0.1107,7,0.0743,898.9

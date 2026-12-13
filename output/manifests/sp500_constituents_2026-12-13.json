@@ -1,0 +1,20 @@
+{
+  "dataset": "sp500_constituents",
+  "source_system": "PostgreSQL sec.public.sp500_constituents",
+  "format": "parquet (all columns string, as stored in source)",
+  "s3_prefix": "s3://lake/raw/sp500_constituents/2026-12-13/",
+  "date_loaded": "2026-12-13",
+  "extract_started": "2026-12-13T15:56:18+00:00",
+  "extract_finished": "2026-12-13T15:56:18+00:00",
+  "files": [
+    {
+      "name": "sp500_constituents-part-0000.parquet",
+      "rows": 503,
+      "bytes": 28031
+    }
+  ],
+  "row_count": 503,
+  "source_row_count": 503,
+  "counts_match": true,
+  "objects_replaced_from_earlier_run_today": 0
+}
